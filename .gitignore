@@ -1,0 +1,9 @@
+# User-specific files
+*.user
+
+# Build results
+[Dd]ebug/
+[Oo]bj/
+
+# Visual Studio
+.vs/
